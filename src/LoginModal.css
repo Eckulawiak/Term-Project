@@ -1,0 +1,168 @@
+/* Full-screen overlay */
+.login-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+}
+
+/* Slight tinted background behind the card */
+.login-modal-backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.35);
+}
+
+/* Card */
+.login-modal-card {
+  position: relative;
+  width: 100%;
+  max-width: 420px;
+  background-color: #ffffff;
+  border-radius: 24px;
+  padding: 2.5rem 2.25rem 2.75rem;
+  box-shadow: 0 18px 45px rgba(15, 23, 42, 0.35);
+  text-align: center;
+  z-index: 60;
+}
+
+/* Close button (top-right) */
+.login-modal-close {
+  position: absolute;
+  top: 0.9rem;
+  right: 1rem;
+  border: none;
+  background: transparent;
+  font-size: 1.4rem;
+  cursor: pointer;
+  color: #6b7280;
+}
+
+.login-modal-close:hover {
+  color: #111827;
+}
+
+/* Icon circle */
+.login-icon-circle {
+  width: 64px;
+  height: 64px;
+  border-radius: 999px;
+  margin: 0 auto 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #4f46e5;
+  color: #ffffff;
+  font-size: 1.8rem;
+}
+
+/* Title + subtitle */
+.login-title {
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 0.4rem;
+}
+
+.login-subtitle {
+  font-size: 0.95rem;
+  color: #6b7280;
+  margin-bottom: 2rem;
+}
+
+/* Form */
+.login-form {
+  text-align: left;
+}
+
+.login-field {
+  margin-bottom: 1.25rem;
+}
+
+.login-label {
+  display: block;
+  margin-bottom: 0.35rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #111827;
+}
+
+/* Inputs */
+.login-input {
+  width: 100%;
+  padding: 0.75rem 0.9rem;
+  border-radius: 0.75rem;
+  border: 1px solid #e5e7eb;
+  background-color: #f3f4f6;
+  font-size: 0.95rem;
+  color: #111827;
+  outline: none;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease,
+    background-color 0.15s ease;
+}
+
+.login-input::placeholder {
+  color: #9ca3af;
+}
+
+.login-input:focus {
+  background-color: #ffffff;
+  border-color: #4f46e5;
+  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.2);
+}
+
+/* Forgot password row */
+.login-extra-row {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 1.5rem;
+}
+
+.login-link-button {
+  border: none;
+  padding: 0;
+  background: transparent;
+  font-size: 0.85rem;
+  color: #4f46e5;
+  cursor: pointer;
+}
+
+.login-link-button:hover {
+  text-decoration: underline;
+}
+
+/* Submit */
+.login-submit {
+  width: 100%;
+  padding: 0.85rem 1rem;
+  border-radius: 0.9rem;
+  border: none;
+  background-color: #020617;
+  color: #ffffff;
+  font-size: 0.98rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.15s ease, transform 0.1s ease,
+    box-shadow 0.15s ease;
+}
+
+.login-submit:hover {
+  background-color: #000;
+  box-shadow: 0 10px 22px rgba(15, 23, 42, 0.3);
+  transform: translateY(-1px);
+}
+
+.login-submit:active {
+  transform: translateY(0);
+  box-shadow: none;
+}
+
+.login-error {
+  margin-bottom: 1rem;
+  font-size: 0.85rem;
+  color: #b91c1c; /* red-700 */
+}

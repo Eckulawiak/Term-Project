@@ -1,35 +1,78 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
-import './App.css'
+import React, { useState } from "react";
+import "./LandingPage.css";
+import LoginModal from "./LoginModal";
+import ChangePasswordModal from "./ChangePasswordModal";
 
-function App() {
-  const [count, setCount] = useState(0)
+const DUMMY_PASSWORD = "qufeedback123";
+
+const App: React.FC = () => {
+  const [isLoginOpen, setIsLoginOpen] = useState(false);
+  const [isChangeOpen, setIsChangeOpen] = useState(false);
+
+  // Single shared password for both users for now
+  const [currentPassword, setCurrentPassword] = useState(DUMMY_PASSWORD);
 
   return (
-    <>
-      <div>
-        <a href="https://vite.dev" target="_blank">
-          <img src={viteLogo} className="logo" alt="Vite logo" />
-        </a>
-        <a href="https://react.dev" target="_blank">
-          <img src={reactLogo} className="logo react" alt="React logo" />
-        </a>
-      </div>
-      <h1>Vite + React</h1>
-      <div className="card">
-        <button onClick={() => setCount((count) => count + 1)}>
-          count is {count}
-        </button>
-        <p>
-          Edit <code>src/App.tsx</code> and save to test HMR
-        </p>
-      </div>
-      <p className="read-the-docs">
-        Click on the Vite and React logos to learn more
-      </p>
-    </>
-  )
-}
+    <div className="landing-root">
+      {/* Hero (visual only) */}
+      <header className="hero-section"></header>
 
-export default App
+      {/* Main content */}
+      <main className="landing-content">
+        <h1 className="page-title">
+          Welcome to the Quinnipiac Course Feedback Logger
+        </h1>
+
+        <section className="intro-section">
+          <h2 className="intro-heading">
+            Make It Easy for Students to Share Course Feedback
+          </h2>
+          <p className="intro-subtitle">
+            The Course Feedback Logger gives students a quick, anonymous way to
+            respond to each lesson while professors receive organized insights
+            they can use to improve clarity, pacing, and engagement.
+          </p>
+
+          <div className="button-row">
+            <button
+              className="primary-button"
+              onClick={() => setIsLoginOpen(true)}
+            >
+              Log In
+            </button>
+          </div>
+        </section>
+      </main>
+
+      {/* Login modal */}
+      <LoginModal
+        isOpen={isLoginOpen}
+        onClose={() => setIsLoginOpen(false)}
+        currentPassword={currentPassword}
+        dummyPassword={DUMMY_PASSWORD}
+        onRequirePasswordChange={() => {
+          // First-time login with dummy password → open change-password modal
+          setIsLoginOpen(false);
+          setIsChangeOpen(true);
+        }}
+        onForgotPassword={() => {
+          // Clicking "Forgot password?" also opens change-password modal
+          setIsLoginOpen(false);
+          setIsChangeOpen(true);
+        }}
+      />
+
+      {/* Change password modal */}
+      <ChangePasswordModal
+        isOpen={isChangeOpen}
+        onClose={() => setIsChangeOpen(false)}
+        currentPassword={currentPassword}
+        onPasswordUpdate={(newPassword) => {
+          setCurrentPassword(newPassword);
+        }}
+      />
+    </div>
+  );
+};
+
+export default App;
