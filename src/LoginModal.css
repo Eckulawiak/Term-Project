@@ -10,7 +10,7 @@
     sans-serif;
 }
 
-/* Slight tinted background behind the card */
+/* background behind the card */
 .login-modal-backdrop {
   position: absolute;
   inset: 0;
@@ -30,7 +30,7 @@
   z-index: 60;
 }
 
-/* Close button (top-right) */
+/* Close button */
 .login-modal-close {
   position: absolute;
   top: 0.9rem;
@@ -60,7 +60,7 @@
   font-size: 1.8rem;
 }
 
-/* Title + subtitle */
+/* Title & subtitle */
 .login-title {
   font-size: 1.35rem;
   font-weight: 700;
@@ -164,5 +164,5 @@
 .login-error {
   margin-bottom: 1rem;
   font-size: 0.85rem;
-  color: #b91c1c; /* red-700 */
+  color: #b91c1c;
 }

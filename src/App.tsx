@@ -14,7 +14,7 @@ const App: React.FC = () => {
 
   return (
     <div className="landing-root">
-      {/* Hero (visual only) */}
+      {/* Hero */}
       <header className="hero-section"></header>
 
       {/* Main content */}
@@ -51,12 +51,12 @@ const App: React.FC = () => {
         currentPassword={currentPassword}
         dummyPassword={DUMMY_PASSWORD}
         onRequirePasswordChange={() => {
-          // First-time login with dummy password → open change-password modal
+          // First-time login with dummy password open change-password modal
           setIsLoginOpen(false);
           setIsChangeOpen(true);
         }}
         onForgotPassword={() => {
-          // Clicking "Forgot password?" also opens change-password modal
+          // Clicking "Forgot password?" opens change-password modal
           setIsLoginOpen(false);
           setIsChangeOpen(true);
         }}

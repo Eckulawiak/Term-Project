@@ -59,17 +59,17 @@ const LoginModal: React.FC<LoginModalProps> = ({
       return;
     }
 
-    // If they used the dummy password → force password change
+    // If they used the dummy password force password change
     if (password === dummyPassword) {
       onRequirePasswordChange();
       return;
     }
 
-    // Otherwise normal login → navigate to their page
+    // Otherwise normal login navigate to their page
     if (user.role === "student") {
-      navigate("/student");
+      navigate("/student"); //replace with student dashboard route
     } else if (user.role === "professor") {
-      navigate("/professor");
+      navigate("/professor"); //replace with professor dashboard route
     }
 
     // Clear fields and close modal
