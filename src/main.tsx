@@ -7,6 +7,7 @@ import FeedbackFormPage from "./FeedbackFormPage.tsx";
 import ProfessorDashboardPage from "./ProfessorDashboardPage.tsx";
 import ViewFeedbackPage from "./ViewFeedbackPage.tsx";
 import { AuthProvider } from "./AuthContext";
+import CourseListPage from "./pages/CourseListPage.tsx";
 
 createRoot(document.getElementById("root")!).render(
   <StrictMode>
@@ -17,6 +18,7 @@ createRoot(document.getElementById("root")!).render(
           <Route path="/feedback" element={<FeedbackFormPage />} />
           <Route path="/professor" element={<ProfessorDashboardPage />} />
           <Route path="/view-feedback" element={<ViewFeedbackPage />} />
+          <Route path="/course-list" element={<CourseListPage />} />
         </Routes>
       </AuthProvider>
     </BrowserRouter>
