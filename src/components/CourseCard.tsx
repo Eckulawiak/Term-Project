@@ -4,6 +4,7 @@ import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faUserGroup } from "@fortawesome/free-solid-svg-icons";
 import { faClock } from "@fortawesome/free-solid-svg-icons";
 import ProgressBar from "./ProgressBar.tsx";
+import { useNavigate } from "react-router-dom";
 
 interface courseInfo {
   name: string;
@@ -22,14 +23,17 @@ const CourseCard: React.FC<courseInfo> = ({
   progress,
   lessons,
 }) => {
+  const navigate = useNavigate();
   return (
+    
+
     <div className="card-container">
       <div className="inner-container">
-        <div className="top-section">
+        <div className="card-top-section">
           <div className="course-label">
             <p>{key}</p>
           </div>
-          <button id="button" onClick={() => alert("Button clicked!")}>
+          <button id="button" onClick={() => navigate(`/course`)}>
             <span>&#8250; </span>
           </button>
         </div>

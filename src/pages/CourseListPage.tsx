@@ -33,34 +33,34 @@ const courses: courseInfo[] = [
 
 const CourseListPage: React.FC = () => {
   return (
-    <div className="courses-page">
-      <header className="navbar-container">
-        <Navbar />
-      </header>
-      {/* Top Section */}
-      <main className="content-container">
-        <div className="top-section">
-          <h2>My Courses</h2>
-          <p>Select a course to view lessons and provide feedback</p>
-        </div>
-        <div className="courses-section">
-          <ul>
-            {courses.map((course) => (
-              <li key={course.key}>
-                <CourseCard
-                  name={course.name}
-                  key={course.key}
-                  professor={course.professor}
-                  students={course.students}
-                  progress={course.progress}
-                  lessons={course.lessons}
-                ></CourseCard>
-              </li>
-            ))}
-          </ul>
-        </div>
-      </main>
-    </div>
+    <>
+    <Navbar />
+      <div className="courses-page">
+        {/* Top Section */}
+        <main className="content-container">
+          <div className="top-section">
+            <h2>My Courses</h2>
+            <p>Select a course to view lessons and provide feedback</p>
+          </div>
+          <div className="courses-section">
+            <ul className="course-list">
+              {courses.map((course) => (
+                <li key={course.key}>
+                  <CourseCard
+                    name={course.name}
+                    key={course.key}
+                    professor={course.professor}
+                    students={course.students}
+                    progress={course.progress}
+                    lessons={course.lessons}
+                  ></CourseCard>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </main>
+      </div>
+     </>
   );
 };
 

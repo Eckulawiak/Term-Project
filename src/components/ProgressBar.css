@@ -34,3 +34,8 @@
 #progress {
   color: rgb(0, 98, 255);
 }
+
+.progress-top-section {
+  display: flex;
+  justify-content: space-between;
+}

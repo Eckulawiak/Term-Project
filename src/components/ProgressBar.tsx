@@ -12,7 +12,7 @@ const ProgressBar: React.FC<ProgressBarProps> = ({ progress, label }) => {
 
   return (
     <div className="progress-bar-container">
-      <div className="top-section">
+      <div className="progress-top-section">
         {label && <span className="progress-bar-label">{label}</span>}
         <p id="progress">{clampedProgress}%</p>
       </div>
