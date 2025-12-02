@@ -9,6 +9,9 @@ const CourseListPage: React.FC = () => {
         <h2>My Courses</h2>
         <p>Select a course to view lessons and provide feedback</p>
       </div>
+      <div className="courses-section">
+        
+      </div>
     </div>
   );
 };
