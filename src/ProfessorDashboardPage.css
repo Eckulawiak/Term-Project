@@ -1,0 +1,113 @@
+.professor-dashboard-root {
+  width: 100%;
+  min-height: 100vh;
+  background: #f3f4f6;
+  padding: 6rem 1.5rem 3rem;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: center;
+}
+
+.professor-dashboard-inner {
+  width: 100%;
+  max-width: 960px;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+/* Card container */
+.professor-card {
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 2rem 2.25rem;
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
+}
+
+/* Section titles and subtitles */
+.professor-section-title {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 0.5rem;
+}
+
+.professor-section-subtitle {
+  font-size: 1rem;
+  color: #6b7280;
+  margin-bottom: 1.8rem;
+}
+
+/* Overview Metrics */
+.professor-metrics {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+  margin-top: 1.5rem;
+}
+
+.professor-metric {
+  flex: 1;
+  min-width: 180px;
+}
+
+.professor-label {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #4b5563;
+  margin-bottom: 0.3rem;
+}
+
+.professor-value {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #111827;
+}
+
+.professor-note {
+  font-size: 0.85rem;
+  color: #6b7280;
+  margin-top: 0.2rem;
+}
+
+/* Course Block */
+.professor-course-header {
+  margin-bottom: 1.5rem;
+}
+
+.professor-course-desc {
+  font-size: 1rem;
+  color: #6b7280;
+  margin-top: 0.5rem;
+}
+
+.professor-course-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+/* Button and actions */
+.professor-actions {
+  margin-top: 1rem;
+}
+
+.professor-view-btn {
+  padding: 0.85rem 2rem;
+  border-radius: 999px;
+  border: none;
+  background: #020617;
+  color: #ffffff;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.15s ease, transform 0.1s ease,
+    box-shadow 0.15s ease;
+}
+
+.professor-view-btn:hover {
+  background: #000000;
+  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.45);
+  transform: translateY(-1px);
+}
