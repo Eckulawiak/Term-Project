@@ -3,13 +3,20 @@ import { createRoot } from "react-dom/client";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import "./index.css";
 import App from "./App.tsx";
+import Student from "./Student.tsx";
+import Professor from "./Professor.tsx";
+import { AuthProvider } from "./AuthContext";
 
 createRoot(document.getElementById("root")!).render(
-  <BrowserRouter>
-    <Routes>
-      <Route path="/">
-        <Route index element={<App />}></Route>
-      </Route>
-    </Routes>
-  </BrowserRouter>
+  <StrictMode>
+    <BrowserRouter>
+      <AuthProvider>
+        <Routes>
+          <Route path="/" element={<App />} />
+          <Route path="/student" element={<Student />} />
+          <Route path="/professor" element={<Professor />} />
+        </Routes>
+      </AuthProvider>
+    </BrowserRouter>
+  </StrictMode>
 );
