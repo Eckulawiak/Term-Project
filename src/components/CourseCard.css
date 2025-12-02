@@ -19,10 +19,10 @@
 .card-top-section {
   display: flex;
   flex-direction: row;
-  justify-content: space-between;
+  justify-content:space-between;
 }
 
-.course-label {
+.card-top-section .course-label {
   background-color: rgba(0, 98, 255, 0.263);
   border-radius: 30px;
   width: 60px;

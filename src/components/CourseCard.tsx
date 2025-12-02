@@ -8,7 +8,7 @@ import { useNavigate } from "react-router-dom";
 
 interface courseInfo {
   name: string;
-  key: string;
+  courseKey: string;
   professor: string;
   students: number;
   progress: number;
@@ -17,7 +17,7 @@ interface courseInfo {
 
 const CourseCard: React.FC<courseInfo> = ({
   name,
-  key,
+  courseKey,
   professor,
   students,
   progress,
@@ -29,7 +29,7 @@ const CourseCard: React.FC<courseInfo> = ({
       <div className="inner-container">
         <div className="card-top-section">
           <div className="course-label">
-            <p>{key}</p>
+            <p>{courseKey}</p>
           </div>
           <button id="course-button" onClick={() => navigate(`/course`)}>
             <span>&#8250; </span>

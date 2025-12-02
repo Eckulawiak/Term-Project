@@ -4,8 +4,9 @@ import CourseCard from "../components/CourseCard";
 import Navbar from "../Navbar";
 
 interface courseInfo {
+  id: number;
   name: string;
-  key: string;
+  courseKey: string;
   professor: string;
   students: number;
   progress: number;
@@ -14,16 +15,18 @@ interface courseInfo {
 
 const courses: courseInfo[] = [
   {
+    id:1,
     name: "Introduction to Computer Science",
-    key: "CS 101",
+    courseKey: "CS 101",
     professor: "Dr. Sarah Johnson",
     students: 98,
     progress: 75,
     lessons: 24,
   },
   {
+    id:2,
     name: "Data Structures and Algorithms",
-    key: "CS 201",
+    courseKey: "CS 201",
     professor: "Prof. Michael Chen",
     students: 118,
     progress: 55,
@@ -34,7 +37,7 @@ const courses: courseInfo[] = [
 const CourseListPage: React.FC = () => {
   return (
     <>
-    <Navbar />
+      <Navbar />
       <div className="courses-page">
         {/* Top Section */}
         <main className="content-container">
@@ -45,10 +48,10 @@ const CourseListPage: React.FC = () => {
           <div className="courses-section">
             <ul className="course-list">
               {courses.map((course) => (
-                <li key={course.key}>
+                <li key={course.id}>
                   <CourseCard
                     name={course.name}
-                    key={course.key}
+                    courseKey={course.courseKey}
                     professor={course.professor}
                     students={course.students}
                     progress={course.progress}
@@ -60,7 +63,7 @@ const CourseListPage: React.FC = () => {
           </div>
         </main>
       </div>
-     </>
+    </>
   );
 };
 
