@@ -34,7 +34,7 @@
   color: rgb(9, 64, 229);
 }
 
-.course-button {
+#course-button {
   width: 50px;
   height: 50px;
   border-radius: 50%;
@@ -45,7 +45,7 @@
   justify-content: center;
 }
 
-button span {
+#course-button span {
   font-size: 36px; /* bigger arrow */
 }
 
