@@ -2,37 +2,25 @@ import React, { useState } from "react";
 import type { FormEvent } from "react";
 import { useNavigate } from "react-router-dom";
 import "./LoginModal.css";
+import { useAuth, type UserRole } from "./AuthContext";
 
 interface LoginModalProps {
   isOpen: boolean;
   onClose: () => void;
-  currentPassword: string;
-  dummyPassword: string;
-  onRequirePasswordChange: () => void;
-  onForgotPassword: () => void;
 }
 
-// Hard-coded users for now
-const USERS = [
-  {
-    email: "student@quinnipiac.edu",
-    role: "student" as const,
-  },
-  {
-    email: "professor@quinnipiac.edu",
-    role: "professor" as const,
-  },
-];
-
-const LoginModal: React.FC<LoginModalProps> = ({
-  isOpen,
-  onClose,
-  currentPassword,
-  dummyPassword,
-  onRequirePasswordChange,
-  onForgotPassword,
-}) => {
+const LoginModal: React.FC<LoginModalProps> = ({ isOpen, onClose }) => {
   const navigate = useNavigate();
+
+  const {
+    dummyPassword,
+    studentLoginEmail,
+    professorLoginEmail,
+    studentPassword,
+    professorPassword,
+    setActiveRole,
+    setMustChangePassword,
+  } = useAuth();
 
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
@@ -45,34 +33,31 @@ const LoginModal: React.FC<LoginModalProps> = ({
     setError("");
 
     const trimmedEmail = email.trim().toLowerCase();
-    const user = USERS.find((u) => u.email.toLowerCase() === trimmedEmail);
 
-    // Check user exists
-    if (!user) {
+    let role: UserRole | null = null;
+    let correctPassword = "";
+
+    if (trimmedEmail === studentLoginEmail.toLowerCase()) {
+      role = "student";
+      correctPassword = studentPassword;
+    } else if (trimmedEmail === professorLoginEmail.toLowerCase()) {
+      role = "professor";
+      correctPassword = professorPassword;
+    }
+
+    if (!role || password !== correctPassword) {
       setError("Invalid email or password.");
       return;
     }
 
-    // Check password matches current stored password
-    if (password !== currentPassword) {
-      setError("Invalid email or password.");
-      return;
-    }
+    setActiveRole(role);
 
-    // If they used the dummy password force password change
     if (password === dummyPassword) {
-      onRequirePasswordChange();
-      return;
+      setMustChangePassword(true);
     }
 
-    // Otherwise normal login navigate to their page
-    if (user.role === "student") {
-      navigate("/student"); //replace with student dashboard route
-    } else if (user.role === "professor") {
-      navigate("/professor"); //replace with professor dashboard route
-    }
+    navigate(role === "student" ? "/student" : "/professor");
 
-    // Clear fields and close modal
     setEmail("");
     setPassword("");
     onClose();
@@ -134,11 +119,7 @@ const LoginModal: React.FC<LoginModalProps> = ({
           {error && <p className="login-error">{error}</p>}
 
           <div className="login-extra-row">
-            <button
-              type="button"
-              className="login-link-button"
-              onClick={onForgotPassword}
-            >
+            <button type="button" className="login-link-button">
               Forgot password?
             </button>
           </div>
