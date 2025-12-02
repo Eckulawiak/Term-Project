@@ -1,5 +1,9 @@
 import React from "react";
 import "./CourseCard.css";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { faUserGroup } from "@fortawesome/free-solid-svg-icons";
+import { faClock } from "@fortawesome/free-solid-svg-icons";
+import ProgressBar from "./ProgressBar.tsx";
 
 interface courseInfo {
   name: string;
@@ -10,23 +14,44 @@ interface courseInfo {
   lessons: number;
 }
 
-/*{name, key, professor, students, progress, lessons}   <courseInfo> */
-
-const CourseCard: React.FC = () => {
+const CourseCard: React.FC<courseInfo> = ({
+  name,
+  key,
+  professor,
+  students,
+  progress,
+  lessons,
+}) => {
   return (
     <div className="card-container">
       <div className="inner-container">
         <div className="top-section">
           <div className="course-label">
-            <p>CS 101</p>
+            <p>{key}</p>
           </div>
           <button id="button" onClick={() => alert("Button clicked!")}>
             <span>&#8250; </span>
           </button>
         </div>
         <div className="middle-section">
-          <p id="class-name">Introduction to Computer Science</p>
-          <p id="prof-name">Dr. Sarah Johnson</p>
+          <p id="class-name">{name}</p>
+          <p id="prof-name">{professor}</p>
+        </div>
+        <div className="bottom-section">
+          <div className="students">
+            <FontAwesomeIcon
+              icon={faUserGroup}
+              style={{ marginRight: "8px" }}
+            />
+            <span>{students} Students</span>
+          </div>
+          <div className="lessons">
+            <FontAwesomeIcon icon={faClock} style={{ marginRight: "8px" }} />
+            <span>{lessons} Lessons</span>
+          </div>
+        </div>
+        <div className="progress-section">
+          <ProgressBar progress={progress} label="Progress" />
         </div>
       </div>
     </div>

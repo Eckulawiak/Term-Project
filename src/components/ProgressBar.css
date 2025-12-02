@@ -1,0 +1,36 @@
+.progress-bar-container {
+  width: 100%;
+  margin-bottom: 10px;
+}
+
+.progress-bar-label {
+  display: block;
+  margin-top: 6px;
+  font-weight: 500;
+  font-size: 14px;
+  color: grey;
+}
+
+.progress-bar-track {
+  background-color: #e0e0e0;
+  border-radius: 5px;
+  height: 8px;
+  overflow: hidden; /* Ensures fill stays within track boundaries */
+  margin-top: 4px;
+}
+
+.progress-bar-fill {
+  background-color: #000cbb; /* Green color for progress */
+  height: 100%;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: bold;
+  transition: width 0.5s ease-in-out; /* Smooth transition for progress changes */
+}
+
+#progress {
+  color: rgb(0, 98, 255);
+}
