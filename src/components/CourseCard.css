@@ -1,0 +1,72 @@
+.card-container {
+  width: 100%;
+  height: 225px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  background-color: #ffffff;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  border-radius: 10px;
+}
+
+.inner-container {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.card-top-section {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.course-label {
+  background-color: rgba(0, 98, 255, 0.263);
+  border-radius: 30px;
+  width: 60px;
+  height: fit-content;
+  margin-top: 8px;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 500;
+  color: rgb(9, 64, 229);
+}
+
+button {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  color: rgb(0, 0, 0);
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+button span {
+  font-size: 36px; /* bigger arrow */
+}
+
+.middle-section {
+  padding: 0px 0px 25px;
+}
+
+#class-name {
+  font-weight: 500;
+}
+#prof-name {
+  color: gray;
+  font-weight: 500;
+}
+
+.bottom-section {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.progress-section {
+  padding: 6px 0px 15px;
+}

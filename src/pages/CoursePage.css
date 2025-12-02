@@ -1,0 +1,68 @@
+
+
+
+
+
+.key-teacher {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    height: fit-content;
+}
+
+
+.key-teacher .course-label {
+  background-color: rgba(0, 98, 255, 0.263);
+  border-radius: 30px;
+  width: 60px;
+  height: fit-content;
+  margin: 2px 8px 0px 0px;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 500;
+  color: rgb(9, 64, 229);
+}
+
+
+.lesson-section {
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(229, 229, 229);
+    width: 100%;
+}
+
+.lesson-list {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 20px 20px 20px 5px;
+  list-style: none;
+  width: 100%;
+}
+
+.lesson-list li {
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+  width: 100%;
+  margin: 10px 10px;
+}
+
+#professor {
+    margin-top: 2px;
+    font-size: 15px;
+    color: rgb(139, 139, 139);
+}
+
+#course-title {
+    margin: 3px 0px 4px;
+
+}
+
+#select-lesson {
+    color: rgb(139, 139, 139);
+}
+
+.course-page-root .top-section {
+    margin: 10px 10px;
+}
+
