@@ -25,15 +25,13 @@ const CourseCard: React.FC<courseInfo> = ({
 }) => {
   const navigate = useNavigate();
   return (
-    
-
     <div className="card-container">
       <div className="inner-container">
         <div className="card-top-section">
           <div className="course-label">
             <p>{key}</p>
           </div>
-          <button id="button" onClick={() => navigate(`/course`)}>
+          <button id="course-button" onClick={() => navigate(`/course`)}>
             <span>&#8250; </span>
           </button>
         </div>
