@@ -1,0 +1,87 @@
+.feedback-view-root {
+  width: 100%;
+  min-height: 100vh;
+  background: #f3f4f6;
+  padding: 6rem 1.5rem 3rem;
+  display: flex;
+  justify-content: center;
+}
+
+.feedback-view-inner {
+  width: 100%;
+  max-width: 960px;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.feedback-view-title {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #111827;
+}
+
+.feedback-view-subtitle {
+  font-size: 1rem;
+  color: #6b7280;
+  margin-bottom: 1rem;
+}
+
+.lesson-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+}
+
+.lesson-card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 1.5rem;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.lesson-number {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #111827;
+}
+
+.lesson-feedback {
+  font-size: 0.9rem;
+  color: #4b5563;
+}
+
+.lesson-title {
+  font-size: 1rem;
+  font-weight: 500;
+  color: #111827;
+}
+
+.lesson-rating {
+  font-size: 1.2rem;
+  color: #fbbf24;
+}
+
+.lesson-average {
+  font-size: 0.9rem;
+  color: #6b7280;
+}
+
+.lesson-details-btn {
+  margin-top: 0.5rem;
+  padding: 0.6rem 1.2rem;
+  border: none;
+  border-radius: 999px;
+  background: #020617;
+  color: #ffffff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.lesson-details-btn:hover {
+  background: #000000;
+}
