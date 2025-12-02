@@ -1,0 +1,15 @@
+.feedback-page-root {
+  width: 100%;
+  min-height: 100vh;
+  background: #f3f4f6;
+  padding: 6rem 1.5rem 3rem;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: center;
+}
+
+.feedback-page-inner {
+  width: 100%;
+  max-width: 960px;
+  margin: 0 auto;
+}

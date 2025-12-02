@@ -1,0 +1,185 @@
+/* Layout */
+.sf-form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: #111827;
+}
+
+.sf-card {
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 1.75rem 2rem;
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
+  margin-bottom: 1.5rem;
+}
+
+/* Section headings */
+.sf-section-title {
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin-bottom: 0.3rem;
+}
+
+.sf-section-subtitle {
+  font-size: 0.95rem;
+  color: #6b7280;
+  margin-bottom: 1.3rem;
+}
+
+/* Slider rows */
+.sf-row + .sf-row {
+  margin-top: 1.4rem;
+}
+
+.sf-row-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 0.4rem;
+}
+
+.sf-label {
+  font-size: 0.98rem;
+  font-weight: 600;
+}
+
+.sf-score {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #4f46e5;
+}
+
+/* Slider styling */
+.sf-slider {
+  width: 100%;
+  appearance: none;
+  height: 10px;
+  border-radius: 999px;
+  background: linear-gradient(to right, #020617 50%, #e5e7eb 50%);
+  outline: none;
+  margin-bottom: 0.35rem;
+}
+
+/* Base track color; JS isn't changing background, so keep dark bar illusion */
+.sf-slider::-webkit-slider-runnable-track {
+  height: 10px;
+  border-radius: 999px;
+  background: #020617;
+}
+.sf-slider::-moz-range-track {
+  height: 10px;
+  border-radius: 999px;
+  background: #020617;
+}
+
+/* Thumb */
+.sf-slider::-webkit-slider-thumb {
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 999px;
+  background: #f9fafb;
+  border: 2px solid #020617;
+  margin-top: -4px;
+  cursor: pointer;
+}
+.sf-slider::-moz-range-thumb {
+  width: 18px;
+  height: 18px;
+  border-radius: 999px;
+  background: #f9fafb;
+  border: 2px solid #020617;
+  cursor: pointer;
+}
+
+.sf-helper {
+  font-size: 0.9rem;
+  color: #6b7280;
+}
+
+/* Stars */
+.sf-stars-row {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 0.6rem;
+}
+
+.sf-star {
+  font-size: 2.1rem;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  color: #e5e7eb;
+  padding: 0;
+  line-height: 1;
+  transition: transform 0.12s ease, color 0.12s ease;
+}
+
+.sf-star-active {
+  color: #facc15;
+}
+
+.sf-star:hover {
+  transform: translateY(-1px) scale(1.03);
+}
+
+/* Textarea */
+.sf-textarea {
+  width: 100%;
+  margin-top: 0.7rem;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+  padding: 0.8rem 1rem;
+  font-size: 0.95rem;
+  resize: vertical;
+  background: #f9fafb;
+}
+
+.sf-textarea::placeholder {
+  color: #9ca3af;
+}
+
+/* Actions */
+.sf-actions {
+  display: flex;
+  justify-content: flex-start;
+  gap: 1rem;
+  margin-top: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.sf-submit-btn,
+.sf-cancel-btn {
+  border-radius: 999px;
+  padding: 0.85rem 2.5rem;
+  font-size: 0.98rem;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.15s ease, box-shadow 0.15s ease,
+    transform 0.1s ease;
+}
+
+.sf-submit-btn {
+  background: #020617;
+  color: #ffffff;
+}
+
+.sf-submit-btn:hover {
+  background: #000000;
+  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.45);
+  transform: translateY(-1px);
+}
+
+.sf-cancel-btn {
+  background: #f9fafb;
+  color: #111827;
+  border: 1px solid #e5e7eb;
+}
+
+.sf-cancel-btn:hover {
+  background: #f3f4f6;
+}

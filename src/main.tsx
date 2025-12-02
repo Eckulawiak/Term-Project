@@ -3,6 +3,7 @@ import { createRoot } from "react-dom/client";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import "./index.css";
 import App from "./App.tsx";
+import FeedbackFormPage from "./FeedbackFormPage.tsx";
 import { AuthProvider } from "./AuthContext";
 
 createRoot(document.getElementById("root")!).render(
@@ -11,6 +12,7 @@ createRoot(document.getElementById("root")!).render(
       <AuthProvider>
         <Routes>
           <Route path="/" element={<App />} />
+          <Route path="/feedback" element={<FeedbackFormPage />} />
         </Routes>
       </AuthProvider>
     </BrowserRouter>
