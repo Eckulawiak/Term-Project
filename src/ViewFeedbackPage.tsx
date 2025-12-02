@@ -1,4 +1,5 @@
 import React from "react";
+import { useNavigate } from "react-router-dom";
 import Navbar from "./Navbar";
 import "./ViewFeedbackPage.css";
 
@@ -42,6 +43,8 @@ const renderStars = (rating: number) => {
 };
 
 const ViewFeedbackPage: React.FC = () => {
+  const navigate = useNavigate();
+
   return (
     <>
       <Navbar />
@@ -63,7 +66,12 @@ const ViewFeedbackPage: React.FC = () => {
                   {renderStars(lesson.averageRating)}
                 </div>
                 <p className="lesson-average">{lesson.averageRating} average</p>
-                <button className="lesson-details-btn">View Details</button>
+                <button
+                  className="lesson-details-btn"
+                  onClick={() => navigate("/lesson-feedback")}
+                >
+                  View Details
+                </button>
               </div>
             ))}
           </div>

@@ -56,7 +56,7 @@ const LoginModal: React.FC<LoginModalProps> = ({ isOpen, onClose }) => {
       setMustChangePassword(true);
     }
 
-    navigate(role === "student" ? "/student" : "/professor");
+    navigate(role === "student" ? "/course-list" : "/professor");
 
     setEmail("");
     setPassword("");
@@ -117,12 +117,6 @@ const LoginModal: React.FC<LoginModalProps> = ({ isOpen, onClose }) => {
           </div>
 
           {error && <p className="login-error">{error}</p>}
-
-          <div className="login-extra-row">
-            <button type="button" className="login-link-button">
-              Forgot password?
-            </button>
-          </div>
 
           <button type="submit" className="login-submit">
             Sign In

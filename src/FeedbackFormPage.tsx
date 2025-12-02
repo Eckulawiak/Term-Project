@@ -1,4 +1,5 @@
 import React, { useState, type FormEvent } from "react";
+import { useNavigate } from "react-router-dom";
 import "./FeedbackFormPage.css";
 import "./StudentFeedbackForm.css";
 import Navbar from "./Navbar";
@@ -13,6 +14,7 @@ export interface FeedbackValues {
 }
 
 const FeedbackFormPage: React.FC = () => {
+  const navigate = useNavigate();
   const [values, setValues] = useState<FeedbackValues>({
     clarity: 7,
     engagement: 8,
@@ -42,6 +44,7 @@ const FeedbackFormPage: React.FC = () => {
 
   const handleCancel = () => {
     console.log("Feedback cancelled");
+    navigate(-1);
   };
 
   return (

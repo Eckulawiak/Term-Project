@@ -1,0 +1,131 @@
+.lesson-feedback-page-root {
+  width: 100%;
+  min-height: 100vh;
+  background: #f3f4f6;
+  padding: 6rem 1.5rem 3rem;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: center;
+}
+
+.lesson-feedback-page-inner {
+  width: 100%;
+  max-width: 960px;
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+}
+
+/* Cards */
+
+.lf-card,
+.lf-header-card {
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 1.75rem 2rem;
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
+}
+
+.lf-header-card {
+  border-left: 6px solid #020617; /* subtle accent */
+}
+
+/* Header */
+
+.lf-title {
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin-bottom: 0.4rem;
+}
+
+.lf-subtitle {
+  font-size: 0.95rem;
+  color: #4b5563;
+  margin-bottom: 0.4rem;
+}
+
+.lf-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.15rem 0.5rem;
+  border-radius: 999px;
+  background: #e5e7eb;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.lf-meta {
+  font-size: 0.9rem;
+  color: #6b7280;
+}
+
+/* Section titles */
+
+.lf-section-title {
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-bottom: 0.3rem;
+}
+
+.lf-section-subtitle {
+  font-size: 0.95rem;
+  color: #6b7280;
+  margin-bottom: 1.1rem;
+}
+
+/* Metrics grid */
+
+.lf-metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1rem 1.5rem;
+}
+
+.lf-metric {
+  display: flex;
+  flex-direction: column;
+  padding: 0.75rem 0.9rem;
+  border-radius: 12px;
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+}
+
+.lf-metric-wide {
+  grid-column: 1 / -1;
+}
+
+.lf-metric-label {
+  font-size: 0.9rem;
+  color: #6b7280;
+  margin-bottom: 0.25rem;
+}
+
+.lf-metric-value {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #111827;
+}
+
+/* Comments */
+
+.lf-comments-list {
+  list-style: disc;
+  padding-left: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.lf-comment-item {
+  font-size: 0.95rem;
+  color: #111827;
+  background: #f9fafb;
+  border-radius: 10px;
+  padding: 0.6rem 0.8rem;
+  border: 1px solid #e5e7eb;
+}
+
+.lf-empty-text {
+  font-size: 0.95rem;
+  color: #6b7280;
+}
